@@ -15,6 +15,9 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  images: {
+    remotePatterns: [new URL("https://react.dev/**")],
+  },
 };
 
 export default nextConfig;
